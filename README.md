@@ -65,7 +65,7 @@ All battery current, in or out, flows through INA219 #1. That one sensor sees so
 > [!WARNING]
 > Each INA219 goes **in series** on a positive line. Never connect battery − to VIN−: that is a dead short through the 0.1 Ω shunt.
 
-The parts list, full wiring, build order and photos are in [docs/hardware.md](docs/hardware.md).
+The parts list, full wiring, build order and photos are in [docs/hardware.md](docs/hardware.md). For a step-by-step guide to wiring it up and using the dashboard, see [docs/connection-and-usage.md](docs/connection-and-usage.md).
 
 ## Repository layout
 
@@ -78,6 +78,7 @@ smart-solar-bank/
 │   ├── blink_test/           checks the ESP32, cable and upload
 │   └── legacy_2s_lm2596/     v1 sketch for the earlier 2S pack + LM2596 build
 └── docs/
+    ├── connection-and-usage.md  wiring and how to use the dashboard
     ├── hardware.md           parts, wiring, build order, photos
     ├── how-it-works.md       measurement, formulas, alerts, dashboard, settings
     ├── troubleshooting.md    every problem we hit and the fix
