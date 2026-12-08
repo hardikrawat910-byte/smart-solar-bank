@@ -4,7 +4,7 @@ A solar-charged 18650 power bank that measures its own voltage, current, power a
 
 ![ESP32](https://img.shields.io/badge/board-ESP32%20DevKit%20V1-1f6feb) ![INA219](https://img.shields.io/badge/sensor-INA219-orange) ![Arduino](https://img.shields.io/badge/IDE-Arduino%202.3-00979D) ![Status](https://img.shields.io/badge/status-working%20prototype-2ea043)
 
-A side project by **Hardik Rawat**, **Shivraj Morde** and **Ismail Mohammed**.
+A side project by **Hardik Rawat** and **Shivraj Morde**.
 
 ![SUNVOLT dashboard preview](docs/images/sunvolt_dashboard_preview.png)
 <sub>Dashboard preview rendered with simulated values. On the device it shows live readings.</sub>
